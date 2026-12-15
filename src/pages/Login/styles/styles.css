@@ -1,0 +1,253 @@
+@keyframes hero-gradient-animation {
+  0% {
+    --s-start-0: 3%;
+    --s-end-0: 22%;
+    --c-0: #rgb(0, 0, 190); /* Azul */
+    --y-0: 16%;
+    --x-0: 59%;
+    --s-start-1: 10.306152829440899%;
+    --s-end-1: 23%;
+    --x-1: 94%;
+    --c-1: hsla(0, 0%, 50%, 1); /* Gris */
+    --y-1: 5%;
+    --x-2: 96%;
+    --y-2: 92%;
+    --s-start-2: 0%;
+    --s-end-2: 14%;
+    --c-2: hsla(0, 0%, 30%, 0.75); /* Gris oscuro */
+    --y-3: 86%;
+    --c-3: #286ebe; /* Azul claro */
+    --x-3: 7%;
+    --s-start-3: 4.667330066468419%;
+    --s-end-3: 36%;
+    --x-4: 59%;
+    --c-4: hsla(0, 0%, 19%, 1); /* Negro */
+    --y-4: 59%;
+    --s-start-4: 13%;
+    --s-end-4: 68%;
+  }
+
+  100% {
+    --s-start-0: 3.315649867374005%;
+    --s-end-0: 33%;
+    --c-0: hsla(240, 100%, 40%, 1); /* Azul */
+    --y-0: 13%;
+    --x-0: 94%;
+    --s-start-1: 3.315649867374005%;
+    --s-end-1: 33%;
+    --x-1: 65%;
+    --c-1: hsla(0, 0%, 60%, 1); /* Gris claro */
+    --y-1: 8%;
+    --x-2: 21%;
+    --y-2: 90%;
+    --s-start-2: 0%;
+    --s-end-2: 27.599468484165186%;
+    --c-2: hsla(0, 0%, 20%, 0.5); /* Gris muy oscuro */
+    --y-3: 19%;
+    --c-3: hsla(240, 100%, 60%, 1); /* Azul */
+    --x-3: 13%;
+    --s-start-3: 12.198718286003295%;
+    --s-end-3: 40%;
+    --x-4: 2%;
+    --c-4: hsla(0, 0%, 28%, 1); /* Negro claro */
+    --y-4: 9%;
+    --s-start-4: 13%;
+    --s-end-4: 68%;
+  }
+}
+
+@property --s-start-0 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 3%;
+}
+
+@property --s-end-0 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 22%;
+}
+
+@property --c-0 {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: rgb(0, 0, 190); /* Azul */
+}
+
+@property --y-0 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 16%;
+}
+
+@property --x-0 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 59%;
+}
+
+@property --s-start-1 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 10.306152829440899%;
+}
+
+@property --s-end-1 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 23%;
+}
+
+@property --x-1 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 94%;
+}
+
+@property --c-1 {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: hsla(0, 0%, 50%, 1); /* Gris */
+}
+
+@property --y-1 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 5%;
+}
+
+@property --x-2 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 96%;
+}
+
+@property --y-2 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 92%;
+}
+
+@property --s-start-2 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+
+@property --s-end-2 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 14%;
+}
+
+@property --c-2 {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: hsla(0, 0%, 30%, 0.75); /* Gris oscuro */
+}
+
+@property --y-3 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 86%;
+}
+
+@property --c-3 {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #286ebe; /* Azul claro */
+}
+
+@property --x-3 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 7%;
+}
+
+@property --s-start-3 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 4.667330066468419%;
+}
+
+@property --s-end-3 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 36%;
+}
+
+@property --x-4 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 59%;
+}
+
+@property --c-4 {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: hsla(0, 0%, 19%, 1); /* Negro */
+}
+
+@property --y-4 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 59%;
+}
+
+@property --s-start-4 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 13%;
+}
+
+@property --s-end-4 {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 68%;
+}
+
+.bg-login {
+  --c-0: rgb(0, 0, 190); /* Azul */
+  --y-0: 16%;
+  --x-0: 59%;
+  --x-1: 94%;
+  --c-1: hsla(0, 0%, 50%, 1); /* Gris */
+  --y-1: 5%;
+  --x-2: 96%;
+  --y-2: 92%;
+  --c-2: hsla(0, 0%, 30%, 0.75); /* Gris oscuro */
+  --y-3: 86%;
+  --c-3: #286ebe; /* Azul claro */
+  --x-3: 7%;
+  --x-4: 59%;
+  --c-4: hsla(0, 0%, 19%, 1); /* Negro */
+  --y-4: 59%;
+  background-color: hsla(0, 0%, 10%, 1); /* Negro muy oscuro */
+  background-image: radial-gradient(
+      circle at var(--x-0) var(--y-0),
+      var(--c-0) var(--s-start-0),
+      transparent var(--s-end-0)
+    ),
+    radial-gradient(
+      circle at var(--x-1) var(--y-1),
+      var(--c-1) var(--s-start-1),
+      transparent var(--s-end-1)
+    ),
+    radial-gradient(
+      circle at var(--x-2) var(--y-2),
+      var(--c-2) var(--s-start-2),
+      transparent var(--s-end-2)
+    ),
+    radial-gradient(
+      circle at var(--x-3) var(--y-3),
+      var(--c-3) var(--s-start-3),
+      transparent var(--s-end-3)
+    ),
+    radial-gradient(
+      circle at var(--x-4) var(--y-4),
+      var(--c-4) var(--s-start-4),
+      transparent var(--s-end-4)
+    );
+  animation: hero-gradient-animation 8s linear infinite alternate;
+  background-blend-mode: normal, normal, normal, normal, normal;
+}
