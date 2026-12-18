@@ -123,12 +123,8 @@ const Sidebar = ({ showSide, handleShowNav, loading, modulesAssigned }) => {
                 <i className="fas fa-plus" />
               )
             }
-
-            
-            
-         
           >
-             <Link
+            <Link
               to={"/gasolineria/surtido-diario"}
               className={`flex justify-start gap-2 py-2 ps-[30px] hover:bg-foreground-800 hover:rounded-lg mb-0.5 ${
                 location.pathname === "/gasolineria/surtido-diario"
@@ -215,6 +211,17 @@ const Sidebar = ({ showSide, handleShowNav, loading, modulesAssigned }) => {
               title={"Configuración Precios Combustible"}
             >
               Configuración Precios Combustible
+            </Link>
+            <Link
+              to={"/gasolineria/configuracion-reportes"}
+              className={`flex justify-start gap-2 py-2 ps-[30px] hover:bg-foreground-800 hover:rounded-lg mb-0.5 ${
+                location.pathname === "/gasolineria/configuracion-reportes"
+                  ? "bg-foreground-800 rounded-lg"
+                  : ""
+              }`}
+              title={"Configuracion Reportes"}
+            >
+              Configuracion Reportes
             </Link>
             <Link
               to={"/gasolineria/configuracion-tipos-de-combustible"}

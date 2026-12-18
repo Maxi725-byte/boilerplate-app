@@ -75,6 +75,13 @@ export const routes = [
         ),
       },
       {
+        name: "Configuracion Reportes",
+        path: "/configuracion-reportes",
+        element: lazy(() =>
+          import("../pages/Gasolineria/ConfiguracionReportes/ConfiguracionReportes")
+        ),
+      },
+      {
         name: "Configuración Tipos de combustible",
         path: "/configuracion-tipos-de-combustible",
         element: lazy(() =>

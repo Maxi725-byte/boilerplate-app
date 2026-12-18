@@ -14,6 +14,8 @@ import RevisionSolicitudes from "@src/pages/Gasolineria/ConfiguracionRevisionSol
 import ConfiguracionSaldosPorCiudad from "@src/pages/Gasolineria/ConfiguracionSaldos/ConfiguracionSaldosPorCiudad";
 import ConfiguracionDispersionesSivale from "@src/pages/Gasolineria/ConfiguracionDispersionesSivale/ConfiguracionDispersionesSivale";
 import ConfiguracionSurtidoDiario from "@src/pages/Gasolineria/ConfiguracionSurtidos/ConfiguracionSurtidoDiario";
+import ConfiguracionReportes from "@src/pages/Gasolineria/ConfiguracionReportes/ConfiguracionReportes";
+
 const TemplateRutas = ({ handleShowNav, loading, modulesAssigned }) => {
   console.log(modulesAssigned);
   const listarRutas = () => {
@@ -62,7 +64,6 @@ const TemplateRutas = ({ handleShowNav, loading, modulesAssigned }) => {
             />
           ))
         )}
-
 
         <Route
           key={`/gasolineria/surtido-diario`}
@@ -142,6 +143,15 @@ const TemplateRutas = ({ handleShowNav, loading, modulesAssigned }) => {
           element={
             <PrivateRoute>
               <ConfiguracionPreciosCombustible />
+            </PrivateRoute>
+          }
+        />
+        <Route
+          key={`/gasolineria/configuracion-reportes`}
+          path={`/gasolineria/configuracion-reportes`}
+          element={
+            <PrivateRoute>
+              <ConfiguracionReportes  />
             </PrivateRoute>
           }
         />
